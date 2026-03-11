@@ -74,3 +74,45 @@
 ## Submission
 
 Upon completion, add your deliverables to git. Then commit git and push your branch to the remote.
+
+==================================================================
+Geo's Readme Section
+----------------------------------------------------------------
+ML Model Monitoring with MLflow and Evidently
+
+This project demonstrates a simplified production-style ML monitoring workflow using MLflow for experiment tracking and Evidently for feature drift detection.
+
+The goal is to simulate how machine learning models can be monitored in production environments and automatically retrained when data drift is detected.
+
+Key Components
+
+Model Training
+
+A RandomForestClassifier is trained on the Iris dataset and logged using MLflow autologging. This records model parameters, metrics, and artifacts.
+
+Drift Simulation
+
+Feature drift is intentionally introduced by modifying the distribution of one of the input features. This simulates real-world changes in incoming data.
+
+Drift Detection
+
+Evidently is used to compare the training data with the new incoming data and generate a drift report highlighting statistical distribution changes.
+
+Model Registry
+
+The trained model is registered in the MLflow Model Registry to simulate how production models are versioned and promoted.
+
+Architecture Overview
+Training Data
+      ↓
+Model Training (scikit-learn)
+      ↓
+Experiment Tracking (MLflow)
+      ↓
+Model Registry
+      ↓
+New Incoming Data
+      ↓
+Drift Detection (Evidently)
+      ↓
+Drift Alert → Retraining Trigger
