@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.env/
+.envrc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Data files
+*.csv
+*.parquet
+*.feather
+*.h5
+
+# Model artifacts
+*.pkl
+*.joblib
+*.onnx
+
+# Monitoring outputs
+monitoring/*.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Large experiment outputs
+outputs/
+artifacts/
